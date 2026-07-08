@@ -6,3 +6,4 @@ Control the paddle using arrow keys, break all blocks to score points, and press
 Includes combo-based sound system for multiple hits.
 
 <img width="792" height="600" alt="image" src="https://github.com/user-attachments/assets/67cb393b-adca-408a-a4ad-4d361e2a6661" />
+
